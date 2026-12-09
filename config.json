@@ -1,7 +1,7 @@
 {
   "maintenance": false,
   "maintenance_msg": "Sedang perbaikan rutin. Kembali lagi nanti.",
-  "panel_url": "pp",
+  "panel_url": "http://network.fkri-tech.biz.id:3182",
   "meta": {
     "title": "CegahTipu — OSINT System",
     "description": "Platform OSINT untuk cek kebocoran data, validasi identitas, dan deteksi penipuan."
